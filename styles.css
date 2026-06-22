@@ -1,0 +1,118 @@
+.bg-body-tertiary{
+    background-color: black !important; 
+
+}
+.navbar-brand{
+    color: white !important;
+
+}
+.nav-link{
+    color: white !important;
+}
+
+
+.container{
+    background-color: rgba(0, 0, 0, 0.077);
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 40rem;
+    margin: auto;
+    margin-top: 2rem;
+}
+
+.Imagenbox{
+    width: 45%;
+    height: 80%;
+    margin-left: 5rem;
+}
+.imagen{
+    max-width: 100%; 
+    height: 32rem;
+    display: block; 
+    
+}
+.TextBox{
+    width: 45%;
+    height: 80%;
+    margin-left: 5rem;
+    margin: auto;
+}
+.titulo{
+    font-size: 3rem;
+  
+}
+.text-justify{
+
+    font-size: larger;
+}
+.btn-primary{
+    background-color: black;
+}
+
+#portafolio{
+
+    padding: 20px;
+    text-align: center;
+}
+
+.galeria{
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.proyecto{
+    width: 300px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    background: black
+}
+
+.proyecto img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.proyecto h3{
+    margin: 15px 0;
+}
+
+.proyecto p{
+    padding: 0 15px 15px;
+}
+
+.containerGaleria{
+ color: #F7F0F0;
+}
+
+.biografiaText{
+    width: 80%;
+    margin: auto;
+    border: solid #1A8BC5;
+    border-radius: 16px;
+    height: 31rem;
+    padding: 2rem;
+    margin-top: 2rem;
+}
+.containerPresentador{
+        margin-top: 2rem;
+    color: #F7F0F0;
+    display: flex;
+}
+
+.imagenPresentador{
+border-radius: 100%;
+    object-fit: cover;
+        max-width: 100%;
+    height: 20rem;
+    display: block;
+    width: 20rem;
+    margin: auto;
+}
+    
