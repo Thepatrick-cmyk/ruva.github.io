@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title> 
+    <link rel="stylesheet" href="boostrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body {
+font-family: 'Montserrat', sans-serif;
+font-size: 18px;
+}
+h1 {
+font-weight: 700; /* Bold */
+}
+p {
+font-weight: 400; /* Regular */
+}
+</style>
+</head>
+<body style="background-color: #282727 ;">
+    <nav class=" navbar  navbar-expand-lg bg-body-tertiary ">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">RUVA</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html" >Inicio │</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="galeria.html">Galeria │</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="biografia.html">Biografia │</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="presentador.html">Presentador </a>
+        </li>
+    
+      </ul>
+      
+    </div>
+  </div>
+</nav>
+
+<div class="containerGaleria">
+
+<section id="portafolio">
+        <link rel="stylesheet" href="Trabajos.css">
+        <h2>Galería</h2>
+
+        <div class="galeria">
+            <div class="proyecto">
+                <img src="resource/lufi.jpeg" alt="Proyecto 1" class="gallery-img" data-bs-toggle="modal" data-bs-target="#imageModal" data-bs-img="resource/lufi.jpeg" style="cursor:pointer;">
+                <div class="descriptionCard">
+                  <h3>Habilidades de un Diseñador</h3>
+                  <p>Contenido educativo diseñado para redes sociales y narrativa visual.</p>
+                </div>
+                
+            </div>
+
+            <div class="proyecto">
+                <img src="resource/foto 2.jpeg" alt="Proyecto 2" class="gallery-img" data-bs-toggle="modal" data-bs-target="#imageModal" data-bs-img="resource/lufi.jpeg" style="cursor:pointer;">
+                <div class="descriptionCard">
+                  <h3>El Viaje del Freelancer</h3>
+                  <p>Diseño promocional para una conferencia enfocada en emprendimiento.</p>
+                </div>
+            </div>
+
+            <div class="proyecto">
+                <img src="resource/foto 3.png" alt="Proyecto 3" class="gallery-img" data-bs-toggle="modal" data-bs-target="#imageModal" data-bs-img="resource/lufi.jpeg" style="cursor:pointer;">
+                <div class="descriptionCard">
+                  <h3>Diseñador Gráfico</h3>
+                  <p>Arte visual de curso para un buen Diseñador Gráfico</p>
+                </div>
+            </div>
+
+        </div>
+        <div class="galeria">
+            <div class="proyecto">
+                <img src="resource/foto4.png" alt="Proyecto 1" class="gallery-img" data-bs-toggle="modal" data-bs-target="#imageModal" data-bs-img="resource/lufi.jpeg" style="cursor:pointer;">
+                <div class="descriptionCard">
+                  <h3>Nuevos Estilos de Carrusel</h3>
+                  <p>Pieza promocional enfocada en tendencias visuales para redes sociales.</p>
+                </div>
+                
+            </div>
+
+            <div class="proyecto">
+                <img src="resource/foto5.png" alt="Proyecto 2" class="gallery-img" data-bs-toggle="modal" data-bs-target="#imageModal" data-bs-img="resource/lufi.jpeg" style="cursor:pointer;">
+                <div class="descriptionCard">
+                  <h3>Diseñador Freelancer</h3>
+                  <p>Arte presentativo de Diseñador Freelancer.</p>
+                </div>
+            </div>
+
+            <div class="proyecto">
+                <img src="resource/foto 6.png" alt="Proyecto 3" class="gallery-img" data-bs-toggle="modal" data-bs-target="#imageModal" data-bs-img="resource/lufi.jpeg" style="cursor:pointer;">
+                <div class="descriptionCard">
+                  <h3>Fuentes Tipográficas</h3>
+                  <p>Arte para descargar fuentes tipográficas gratis en 3 paginas distintas.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+</div>
+
+
+<div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content bg-transparent border-0">
+      <div class="modal-body p-0">
+        <img id="modalImage" src="" class="img-fluid w-100" alt="">
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script src="boostrap/js/bootstrap.bundle.min.js"></script>
+<script src="js/gallery.js"></script>
+
+</body>
+</html>
